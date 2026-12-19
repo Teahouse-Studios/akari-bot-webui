@@ -404,7 +404,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@ctrl/tinycolor@npm:^4.3.0":
+"@ctrl/tinycolor@npm:^4.3.2":
   version: 4.3.2
   resolution: "@ctrl/tinycolor@npm:4.3.2"
   checksum: 10c0/1f83ca68f9108167fd206b1f27241656346f406a67fd65a8a8962915f2b1baab4e386aa6461e9b7fe8c693701cfb3d1752679d531532b20adea2fc099b1b6e0d
@@ -2068,10 +2068,10 @@ __metadata:
   linkType: hard
 
 "element-plus@npm:^2.10.7":
-  version: 2.14.9
-  resolution: "element-plus@npm:2.14.9"
+  version: 2.14.10
+  resolution: "element-plus@npm:2.14.10"
   dependencies:
-    "@ctrl/tinycolor": "npm:^4.3.0"
+    "@ctrl/tinycolor": "npm:^4.3.2"
     "@element-plus/icons-vue": "npm:^2.3.2"
     "@floating-ui/dom": "npm:^1.8.0"
     "@popperjs/core": "npm:@sxzz/popperjs-es@^2.11.8"
@@ -2085,10 +2085,10 @@ __metadata:
     lodash-unified: "npm:^1.0.3"
     memoize-one: "npm:^6.0.0"
     normalize-wheel-es: "npm:^1.2.0"
-    vue-component-type-helpers: "npm:^3.3.14"
+    vue-component-type-helpers: "npm:^3.4.1"
   peerDependencies:
     vue: ^3.3.7
-  checksum: 10c0/6ceabe33ad31427a358073fdfe238775653c478e366865ff6d07a666addaf66caa762799fc5508bda0b09b030676741080b276d47416602c90d2dd9fbea2a1ca
+  checksum: 10c0/fc1cdd75778808e9102c1b9029b3b94478a8ed57f3c0c94cecbeb426c8657597d494012bb8db0f4b73062d75108b3a470961970fa68f2b1f2a480902647fa1b8
   languageName: node
   linkType: hard
 
@@ -4791,10 +4791,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vue-component-type-helpers@npm:^3.3.14":
-  version: 3.3.14
-  resolution: "vue-component-type-helpers@npm:3.3.14"
-  checksum: 10c0/2c22d3d977424a03dffa77eda6dcd88af6d6b5506a85d9825af6baf54f78ce8e84acbd095868d13145c10916a1c270bd06cff0f05b128ce6d42153e8f73e99b6
+"vue-component-type-helpers@npm:^3.4.1":
+  version: 3.4.3
+  resolution: "vue-component-type-helpers@npm:3.4.3"
+  checksum: 10c0/f8e9dcb76319c13123af43ed6e2ae17fe381bd88a3a7147369c3c6d5776f8fbe6c1617d8e9cca22b3c01cb2f0cb1e21b0cfe2e5e63e1b9a24772d1cec57002af
   languageName: node
   linkType: hard
 
