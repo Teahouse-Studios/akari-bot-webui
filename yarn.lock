@@ -3194,8 +3194,8 @@ __metadata:
   linkType: hard
 
 "markdown-it@npm:^15.0.0":
-  version: 15.1.0
-  resolution: "markdown-it@npm:15.1.0"
+  version: 15.1.1
+  resolution: "markdown-it@npm:15.1.1"
   dependencies:
     argparse: "npm:^3.0.4"
     entities: "npm:^8.1.0"
@@ -3205,7 +3205,7 @@ __metadata:
     uc.micro: "npm:^3.0.0"
   bin:
     markdown-it: bin/markdown-it.mjs
-  checksum: 10c0/20a0fdb8e24bdafa29ee40a5a3388d3267273b4c99fcb496c9d27baaa27d7bf6d1d16487fb8fffe18e102d39fe5a5889579d8931a9a6383fbe41e1e0ce833eda
+  checksum: 10c0/6abfd7ebec6a09b2ee5bc8596d9de27c8824fb7e97b610fdfd69e7f6de294b167538b3a4a826b503785da222fb19b4d477c1d058a49bca49020b024ddd427f88
   languageName: node
   linkType: hard
 
