@@ -4860,8 +4860,8 @@ __metadata:
   linkType: hard
 
 "vue3-emoji-picker@npm:^2.0.0":
-  version: 2.1.0
-  resolution: "vue3-emoji-picker@npm:2.1.0"
+  version: 2.2.0
+  resolution: "vue3-emoji-picker@npm:2.2.0"
   dependencies:
     "@popperjs/core": "npm:^2.11.8"
   peerDependencies:
@@ -4869,7 +4869,7 @@ __metadata:
   peerDependenciesMeta:
     vue:
       optional: true
-  checksum: 10c0/710b4aba672d63535ac4e459c7e3d13b18539df8badb69d812be42a934f9838b4f2f47416317d2866cbb0ec715dbf18ffe533b44ffc9119ad365ac5461ced8ab
+  checksum: 10c0/c1bf7eaadb383f7e25a57606dbbb7ecd748e57de179c12cabf474f359038f7b6f435a16d0880ba6d6254b832a3ec5c992a3d405d550e93151c2fd988bc1b5fa7
   languageName: node
   linkType: hard
 
